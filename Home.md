@@ -23,4 +23,14 @@ sudo ./prepare.py -p desktop -DENABLE_NON_FREE_CODECS=ON -DENABLE_GPL_THIRD_PART
 open WORK/desktop/PACKAGE/Linphone.app
 
 
+----------------------------------------------------------------------------------------
 
+you will need to install java and qt creator free prior to running make commands above 
+
+you will also need to add the following paths by copy pasting this into your terminal in the 
+
+same directory that the linphone-desktop folder is in 
+
+export PATH=/usr/local/bin:$PATH
+Qt5_DIR="/usr/local/Cellar/qt/5.9.1/mkspecs/features/data/cmake"
+PATH="/usr/local/Cellar/qt/5.9.1/bin/:$PATH"
