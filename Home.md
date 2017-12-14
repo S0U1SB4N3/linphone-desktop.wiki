@@ -12,4 +12,5 @@ on Dec 14, 2017 at 1600 or 4:00pm cst
 the following commands were ran for the first time build 
 
 sudo ./prepare.py -c 
+
 sudo ./prepare.py -p desktop -DENABLE_NON_FREE_CODECS=ON -DENABLE_GPL_THIRD_PARTIES=NO -DENABLE_FFMPEG=NO 
