@@ -12,6 +12,9 @@ git clone -b 4.1.x  https://github.com/BelledonneCommunications/linphone-desktop
 on Dec 14, 2017 at 1600 or 4:00pm cst
 
 ================================================================================================
+USE THIS SOURCE BELOW FOR THIS PROJECT 
+
+git clone https://github.com/S0U1SB4N3/linphone-desktop.git --recursive
 
 the following commands were ran for the first time build 
 
